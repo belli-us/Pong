@@ -1,0 +1,3 @@
+- Removed unused Snake logic files (`snake-logic.js`, `snake-logic.test.js`).
+- Updated `index.html` to load `snake-game.js` as a classic deferred script (no ES module), so the game opens directly via `index.html` without a dev server.
+- Runtime: 2026-02-23 17:17:59

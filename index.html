@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pong</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Pong</h1>
+      <section class="hud">
+        <p>Score: <span id="score">0</span></p>
+        <p id="status">Press Start to play</p>
+      </section>
+      <section class="actions">
+        <button id="start-btn" type="button">Start</button>
+      </section>
+      <canvas id="game" width="480" height="320" aria-label="Pong game area"></canvas>
+      <p class="hint">Move paddle with Left/Right arrows.</p>
+    </main>
+    <script src="./pong-game.js" defer></script>
+  </body>
+</html>
